@@ -5,14 +5,16 @@ Companion guides for videos — commands, configs, and links.
 ## Latest
 
 <!-- managed:latest-article:start -->
-- [Homelable](/articles/homelable/)
+- [Gluetun on Unraid](/articles/gluetun-unraid/)
 <!-- managed:latest-article:end -->
 
 ## All Articles
 
 <!-- managed:all-articles:start -->
+- [Beszel on Unraid](/articles/beszel-unraid/)
 - [Cloud-Init](/articles/cloud-init/)
 - [Forgejo on Unraid](/articles/forgejo-unraid/)
+- [Gluetun on Unraid](/articles/gluetun-unraid/)
 - [Homelable](/articles/homelable/)
 - [Homepage](/articles/homepage/)
 - [Odysseus](/articles/odysseus/)

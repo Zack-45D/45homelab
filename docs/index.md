@@ -10,7 +10,7 @@ hero:
   actions:
     - theme: brand
       text: Latest Article
-      link: /articles/homelable/
+      link: /articles/gluetun-unraid/
     - theme: alt
       text: Browse All Articles
       link: /articles/
@@ -24,6 +24,8 @@ hero:
   the most recent 10. Keep the marker comments intact.
 -->
 <!-- managed:home-articles:start -->
+- [Gluetun on Unraid](/articles/gluetun-unraid/)
+- [Beszel on Unraid](/articles/beszel-unraid/)
 - [Homelable](/articles/homelable/)
 - [Forgejo on Unraid](/articles/forgejo-unraid/)
 - [X15 Gaming VM](/articles/x15-gaming-vm/)
