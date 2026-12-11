@@ -81,8 +81,10 @@ export default {
           text: "Articles",
           items: [
             // managed:articles-sidebar:start
+            { text: "Beszel on Unraid", link: "/articles/beszel-unraid/" },
             { text: "Cloud-Init", link: "/articles/cloud-init/" },
             { text: "Forgejo on Unraid", link: "/articles/forgejo-unraid/" },
+            { text: "Gluetun on Unraid", link: "/articles/gluetun-unraid/" },
             { text: "Homelable", link: "/articles/homelable/" },
             { text: "Homepage", link: "/articles/homepage/" },
             { text: "Odysseus", link: "/articles/odysseus/" },
